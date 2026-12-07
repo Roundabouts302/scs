@@ -37,7 +37,7 @@ DOCUMENT = WINDOW.document
 
 APP_WIDTH = 1050
 APP_HEIGHT = 700
-EXAMPLE_URL = "apps/assets/charizard-spritesheet.png"
+EXAMPLE_URL = "apps/assets/omanyte-spritesheet.png"
 # Single canonical URL. Relative, same-origin, no crossOrigin.
 # The app is exec'd text, it has no file base, so this resolves
 # against the page URL. Sandbox and ?app= are the same page
@@ -52,13 +52,13 @@ EXAMPLE_GRID = {
 }
 
 EXAMPLE_ANIMS = [
-    {"name": "walk_down", "frames": "6-8", "fps": "12",
+    {"name": "walk_down", "frames": "8-11", "fps": "12",
      "loop": True, "pingpong": False},
-    {"name": "walk_up", "frames": "0-2", "fps": "12",
+    {"name": "walk_up", "frames": "0-3", "fps": "12",
      "loop": True, "pingpong": False},
-    {"name": "walk_left", "frames": "9-11", "fps": "12",
+    {"name": "walk_left", "frames": "12-15", "fps": "12",
      "loop": True, "pingpong": False},
-    {"name": "walk_right", "frames": "3-5", "fps": "12",
+    {"name": "walk_right", "frames": "4-7", "fps": "12",
      "loop": True, "pingpong": False},
 ]
 
